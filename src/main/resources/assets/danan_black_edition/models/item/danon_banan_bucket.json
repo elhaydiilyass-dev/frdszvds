@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "danan_black_edition:item/danon_banan_bucket"
+  }
+}

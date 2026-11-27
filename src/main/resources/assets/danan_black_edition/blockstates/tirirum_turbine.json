@@ -1,0 +1,27 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "danan_black_edition:block/tirirum_turbine"
+    },
+    "facing=south": {
+      "model": "danan_black_edition:block/tirirum_turbine",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "danan_black_edition:block/tirirum_turbine",
+      "y": 270
+    },
+    "facing=east": {
+      "model": "danan_black_edition:block/tirirum_turbine",
+      "y": 90
+    },
+    "facing=up": {
+      "model": "danan_black_edition:block/tirirum_turbine",
+      "x": 270
+    },
+    "facing=down": {
+      "model": "danan_black_edition:block/tirirum_turbine",
+      "x": 90
+    }
+  }
+}

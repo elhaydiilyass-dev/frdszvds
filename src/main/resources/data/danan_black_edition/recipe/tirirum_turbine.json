@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "ITI",
+    "SCS",
+    "IBI"
+  ],
+  "key": {
+    "I": {
+      "item": "create:iron_sheet"
+    },
+    "T": {
+      "item": "danan_black_edition:tirirum"
+    },
+    "S": {
+      "item": "create:shaft"
+    },
+    "C": {
+      "item": "create:brass_casing"
+    },
+    "B": {
+      "item": "danan_black_edition:bananium_sheet"
+    }
+  },
+  "result": {
+    "id": "danan_black_edition:tirirum_turbine",
+    "count": 1
+  }
+}

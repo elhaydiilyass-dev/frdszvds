@@ -1,0 +1,13 @@
+{
+  "type": "create:pressing",
+  "ingredients": [
+    {
+      "item": "danan_black_edition:bananium"
+    }
+  ],
+  "results": [
+    {
+      "id": "danan_black_edition:bananium_sheet"
+    }
+  ]
+}

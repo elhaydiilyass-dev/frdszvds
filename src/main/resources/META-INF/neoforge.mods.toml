@@ -1,0 +1,32 @@
+modLoader = "javafml"
+loaderVersion = "[1,)"
+license = "All Rights Reserved"
+
+[[mods]]
+modId = "danan_black_edition"
+version = "1.0.0"
+displayName = "Danan Black Edition"
+description = '''
+An addon for Create: Bananium, Banan Oil, Danon Banan, Tirirum and the Danane Engine.
+'''
+
+[[dependencies.danan_black_edition]]
+modId = "neoforge"
+type = "required"
+versionRange = "[21.1.0,)"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.danan_black_edition]]
+modId = "minecraft"
+type = "required"
+versionRange = "[1.21.1]"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.danan_black_edition]]
+modId = "create"
+type = "required"
+versionRange = "[6.0.10,6.1.0)"
+ordering = "NONE"
+side = "BOTH"

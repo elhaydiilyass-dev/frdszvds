@@ -1,0 +1,17 @@
+{
+  "type": "create:emptying",
+  "ingredients": [
+    {
+      "item": "danan_black_edition:danon_banan_bottle"
+    }
+  ],
+  "results": [
+    {
+      "id": "minecraft:glass_bottle"
+    },
+    {
+      "id": "danan_black_edition:danon_banan",
+      "amount": 250
+    }
+  ]
+}

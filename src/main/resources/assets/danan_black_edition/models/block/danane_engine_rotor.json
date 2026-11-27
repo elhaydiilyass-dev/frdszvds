@@ -1,0 +1,208 @@
+{
+  "textures": {
+    "casing": "danan_black_edition:block/engine_casing",
+    "cylinder": "danan_black_edition:block/engine_cylinder",
+    "flywheel": "danan_black_edition:block/engine_flywheel",
+    "pipe": "danan_black_edition:block/engine_pipe",
+    "tank": "danan_black_edition:block/engine_tank",
+    "particle": "danan_black_edition:block/engine_casing"
+  },
+  "elements": [
+    {
+      "from": [
+        6,
+        6,
+        8
+      ],
+      "to": [
+        10,
+        10,
+        11
+      ],
+      "faces": {
+        "north": {
+          "texture": "#pipe"
+        },
+        "east": {
+          "texture": "#pipe"
+        },
+        "south": {
+          "texture": "#pipe"
+        },
+        "west": {
+          "texture": "#pipe"
+        },
+        "up": {
+          "texture": "#pipe"
+        },
+        "down": {
+          "texture": "#pipe"
+        }
+      }
+    },
+    {
+      "from": [
+        3,
+        5,
+        11
+      ],
+      "to": [
+        13,
+        11,
+        13
+      ],
+      "faces": {
+        "north": {
+          "texture": "#flywheel",
+          "uv": [
+            0,
+            3.2,
+            16,
+            12.8
+          ]
+        },
+        "east": {
+          "texture": "#cylinder"
+        },
+        "south": {
+          "texture": "#flywheel",
+          "uv": [
+            0,
+            3.2,
+            16,
+            12.8
+          ]
+        },
+        "west": {
+          "texture": "#cylinder"
+        },
+        "up": {
+          "texture": "#cylinder"
+        },
+        "down": {
+          "texture": "#cylinder"
+        }
+      }
+    },
+    {
+      "from": [
+        5,
+        11,
+        11
+      ],
+      "to": [
+        11,
+        13,
+        13
+      ],
+      "faces": {
+        "north": {
+          "texture": "#flywheel",
+          "uv": [
+            3.2,
+            0,
+            12.8,
+            3.2
+          ]
+        },
+        "east": {
+          "texture": "#cylinder"
+        },
+        "south": {
+          "texture": "#flywheel",
+          "uv": [
+            3.2,
+            0,
+            12.8,
+            3.2
+          ]
+        },
+        "west": {
+          "texture": "#cylinder"
+        },
+        "up": {
+          "texture": "#cylinder"
+        },
+        "down": {
+          "texture": "#cylinder"
+        }
+      }
+    },
+    {
+      "from": [
+        5,
+        3,
+        11
+      ],
+      "to": [
+        11,
+        5,
+        13
+      ],
+      "faces": {
+        "north": {
+          "texture": "#flywheel",
+          "uv": [
+            3.2,
+            12.8,
+            12.8,
+            16
+          ]
+        },
+        "east": {
+          "texture": "#cylinder"
+        },
+        "south": {
+          "texture": "#flywheel",
+          "uv": [
+            3.2,
+            12.8,
+            12.8,
+            16
+          ]
+        },
+        "west": {
+          "texture": "#cylinder"
+        },
+        "up": {
+          "texture": "#cylinder"
+        },
+        "down": {
+          "texture": "#cylinder"
+        }
+      }
+    },
+    {
+      "from": [
+        6,
+        6,
+        13
+      ],
+      "to": [
+        10,
+        10,
+        16
+      ],
+      "faces": {
+        "north": {
+          "texture": "#pipe"
+        },
+        "east": {
+          "texture": "#pipe"
+        },
+        "south": {
+          "texture": "#pipe"
+        },
+        "west": {
+          "texture": "#pipe"
+        },
+        "up": {
+          "texture": "#pipe"
+        },
+        "down": {
+          "texture": "#pipe"
+        }
+      }
+    }
+  ]
+}

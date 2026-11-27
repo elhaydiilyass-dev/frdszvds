@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "active=false": {
+      "model": "danan_black_edition:block/tirir_charger"
+    },
+    "active=true": {
+      "model": "danan_black_edition:block/tirir_charger"
+    }
+  }
+}

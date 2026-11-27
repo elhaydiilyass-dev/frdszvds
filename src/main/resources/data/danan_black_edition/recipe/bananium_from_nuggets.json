@@ -1,0 +1,37 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "danan_black_edition:bananium_nugget"
+    },
+    {
+      "item": "danan_black_edition:bananium_nugget"
+    },
+    {
+      "item": "danan_black_edition:bananium_nugget"
+    },
+    {
+      "item": "danan_black_edition:bananium_nugget"
+    },
+    {
+      "item": "danan_black_edition:bananium_nugget"
+    },
+    {
+      "item": "danan_black_edition:bananium_nugget"
+    },
+    {
+      "item": "danan_black_edition:bananium_nugget"
+    },
+    {
+      "item": "danan_black_edition:bananium_nugget"
+    },
+    {
+      "item": "danan_black_edition:bananium_nugget"
+    }
+  ],
+  "result": {
+    "id": "danan_black_edition:bananium",
+    "count": 1
+  }
+}

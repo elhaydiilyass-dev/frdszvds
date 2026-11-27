@@ -1,0 +1,51 @@
+{
+  "type": "create:mixing",
+  "ingredients": [
+    {
+      "item": "danan_black_edition:bananium"
+    },
+    {
+      "item": "danan_black_edition:bananium"
+    },
+    {
+      "item": "danan_black_edition:bananium"
+    },
+    {
+      "item": "danan_black_edition:bananium"
+    },
+    {
+      "item": "danan_black_edition:bananium"
+    },
+    {
+      "item": "danan_black_edition:bananium"
+    },
+    {
+      "item": "danan_black_edition:bananium"
+    },
+    {
+      "item": "danan_black_edition:bananium"
+    },
+    {
+      "item": "minecraft:sugar"
+    },
+    {
+      "item": "minecraft:sugar"
+    },
+    {
+      "item": "minecraft:sugar"
+    },
+    {
+      "item": "minecraft:sugar"
+    },
+    {
+      "fluid": "minecraft:water",
+      "amount": 500
+    }
+  ],
+  "results": [
+    {
+      "id": "danan_black_edition:banan_oil",
+      "amount": 1000
+    }
+  ]
+}

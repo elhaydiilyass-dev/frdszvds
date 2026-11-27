@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "NNN",
+    "NNN",
+    "NNN"
+  ],
+  "key": {
+    "N": {
+      "item": "danan_black_edition:bananium"
+    }
+  },
+  "result": {
+    "id": "danan_black_edition:bananium_block",
+    "count": 1
+  }
+}

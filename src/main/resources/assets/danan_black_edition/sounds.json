@@ -1,0 +1,29 @@
+{
+  "block.danane_engine.loop": {
+    "subtitle": "subtitles.danan_black_edition.engine_loop",
+    "sounds": [
+      {
+        "name": "danan_black_edition:danane_engine_loop",
+        "stream": false
+      }
+    ]
+  },
+  "block.danane_engine.start": {
+    "subtitle": "subtitles.danan_black_edition.engine_start",
+    "sounds": [
+      {
+        "name": "danan_black_edition:danane_engine_start",
+        "stream": false
+      }
+    ]
+  },
+  "block.danane_engine.stop": {
+    "subtitle": "subtitles.danan_black_edition.engine_stop",
+    "sounds": [
+      {
+        "name": "danan_black_edition:danane_engine_stop",
+        "stream": false
+      }
+    ]
+  }
+}

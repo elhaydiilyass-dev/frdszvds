@@ -1,0 +1,19 @@
+{
+  "type": "create:crushing",
+  "ingredients": [
+    {
+      "item": "danan_black_edition:tirirum"
+    }
+  ],
+  "processing_time": 350,
+  "results": [
+    {
+      "id": "danan_black_edition:bananium_nugget",
+      "chance": 0.4
+    },
+    {
+      "id": "danan_black_edition:bananium",
+      "chance": 0.4
+    }
+  ]
+}

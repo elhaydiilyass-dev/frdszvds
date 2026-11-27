@@ -1,0 +1,27 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "danan_black_edition:block/rotary_danan_engine"
+    },
+    "facing=south": {
+      "model": "danan_black_edition:block/rotary_danan_engine",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "danan_black_edition:block/rotary_danan_engine",
+      "y": 270
+    },
+    "facing=east": {
+      "model": "danan_black_edition:block/rotary_danan_engine",
+      "y": 90
+    },
+    "facing=up": {
+      "model": "danan_black_edition:block/rotary_danan_engine",
+      "x": 270
+    },
+    "facing=down": {
+      "model": "danan_black_edition:block/rotary_danan_engine",
+      "x": 90
+    }
+  }
+}

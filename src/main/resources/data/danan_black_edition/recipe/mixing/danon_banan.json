@@ -1,0 +1,19 @@
+{
+  "type": "create:mixing",
+  "ingredients": [
+    {
+      "fluid": "danan_black_edition:banan_oil",
+      "amount": 500
+    },
+    {
+      "tag": "c:milk",
+      "amount": 500
+    }
+  ],
+  "results": [
+    {
+      "id": "danan_black_edition:danon_banan",
+      "amount": 250
+    }
+  ]
+}

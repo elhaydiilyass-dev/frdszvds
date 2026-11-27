@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "IBI",
+    "SRS",
+    "ICI"
+  ],
+  "key": {
+    "I": {
+      "item": "create:iron_sheet"
+    },
+    "B": {
+      "item": "danan_black_edition:bananium_sheet"
+    },
+    "S": {
+      "item": "create:shaft"
+    },
+    "R": {
+      "item": "create:rotation_speed_controller"
+    },
+    "C": {
+      "item": "create:brass_casing"
+    }
+  },
+  "result": {
+    "id": "danan_black_edition:tirir_charger",
+    "count": 1
+  }
+}
